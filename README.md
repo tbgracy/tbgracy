@@ -1,7 +1,7 @@
 ### Hi there 👋
 - 🤓 The name is Gracy
 - 👨‍💻 Python and Typescript developer with an emphasis on frontend stuff
-- 📫 You can contact me at [gtsierenana@gmail.com](mailto:gtsierenana@gmail.com) or on [linkedin](https://www.linkedin.com/in/tbgracy/)
+- 📫 You can contact me at [gtsierenana@gmail.com](mailto:gtsierenana@gmail.com)
 
 <!--
 **tbgracy/tbgracy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
